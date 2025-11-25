@@ -1,0 +1,191 @@
+.steps-section {
+  width: 100vw;
+  padding: 30px 60px;
+  text-align: center;
+  margin-top: 120px;
+}
+
+.steps-section h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #1a1a1a;
+}
+
+.steps-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  width: 100%;
+  margin-top: 120px;
+}
+
+.step-card {
+  width: 30%;
+  text-align: center;
+  position: relative;
+}
+
+.step-number {
+  width: 35px;
+  height: 35px;
+  background-color: #5c4df1;
+  color: white;
+  font-weight: 600;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 12px;
+  font-size: 18px;
+}
+
+.icon-wrapper {
+  width: 70px;
+  height: 70px;
+  background: #f4f0ff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 14px;
+}
+
+.step-icon {
+  font-size: 32px;
+  color: #5c4df1;
+}
+
+.step-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.step-card p {
+  font-size: 15px;
+  color: #555;
+  max-width: 240px;
+  margin: 0 auto;
+}
+
+.line-divider1 {
+  width: 30%;
+  margin-left: 740px;
+  bottom: 181.5px;
+  height: 4px;
+  background: #c3bfbf;
+  position: relative;
+  z-index: 1;
+}
+
+.line-divider2 {
+  width: 30%;
+  margin-left: 250px;
+  bottom: 185px;
+  height: 4px;
+  background: #c3bfbf;
+  position: relative;
+  z-index: 1;
+}
+
+
+/* ========================= */
+/*      STEPS RESPONSIVE     */
+/* ========================= */
+
+/* --- Tablets (992px) --- */
+@media (max-width: 992px) {
+
+  .steps-section {
+    padding: 30px 30px;
+    margin-top: 90px;
+  }
+
+  .steps-section h2 {
+    font-size: 32px;
+  }
+
+  .steps-container {
+    gap: 30px;
+  }
+
+  .step-card {
+    width: 32%;
+  }
+
+  /* Fix connector lines */
+  .line-divider1,
+  .line-divider2 {
+    display: none;
+  }
+}
+
+/* --- Mobiles (768px) --- */
+@media (max-width: 768px) {
+
+  .steps-section {
+    padding: 20px 20px;
+    margin-top: 70px;
+  }
+
+  .steps-section h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+
+  .steps-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    margin-top: 60px;
+  }
+
+  .step-card {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .step-card h3 {
+    font-size: 17px;
+  }
+
+  .step-card p {
+    font-size: 14px;
+    max-width: 260px;
+  }
+
+  /* Kill the lines completely */
+  .line-divider1,
+  .line-divider2 {
+    display: none;
+  }
+}
+
+/* --- Small phones (480px) --- */
+@media (max-width: 480px) {
+
+  .steps-section h2 {
+    font-size: 24px;
+  }
+
+  .icon-wrapper {
+    width: 60px;
+    height: 60px;
+  }
+
+  .step-icon {
+    font-size: 28px;
+  }
+
+  .step-number {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+  }
+
+  .step-card p {
+    font-size: 13px;
+  }
+}
